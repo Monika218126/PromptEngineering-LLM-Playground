@@ -5,7 +5,6 @@
 **Project type:** No-code AI experiment  
 **Platform:** Google AI Studio  
 **Model:** Gemini Hydrogen (gemini-4-hydrogen) 
-
 **Domain:** Artificial Intelligence and Machine Learning
 
 ---

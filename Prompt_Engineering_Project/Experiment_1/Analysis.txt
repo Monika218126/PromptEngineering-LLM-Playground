@@ -1,0 +1,27 @@
+# Experiment 1 — Analysis
+
+## Aim
+Compare zero-shot and few-shot prompting for customer-review sentiment classification.
+
+## Dataset
+Five customer reviews are included in both prompt files.
+
+## Comparison
+| Review | Zero-shot | Few-shot |
+|---|---|---|
+| 1 | Positive | Positive |
+| 2 | Negative | Negative |
+| 3 | Neutral | Neutral |
+| 4 | Neutral | Neutral |
+| 5 | Positive | Positive |
+
+Agreement = 5 / 5 × 100 = **100%**.
+
+## Analysis
+Both supplied outputs produced identical classifications for all five reviews. Zero-shot prompting performed well without examples. Few-shot prompting demonstrated the intended labelling pattern, but did not change the observed classifications in this small sample. A larger and more varied dataset would be needed to assess whether few-shot prompting improves performance.
+
+## Conclusion
+Both techniques were consistent on this small dataset. Few-shot examples can clarify the expected format and task behaviour, especially for more complex classification rules.
+
+## Limitation
+This is a five-item dataset. Agreement between two outputs is not the same as independently measured classification accuracy because no separately annotated ground-truth dataset was provided.

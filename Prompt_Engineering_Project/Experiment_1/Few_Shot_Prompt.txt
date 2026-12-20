@@ -1,0 +1,29 @@
+You are a customer review sentiment classifier.
+
+Classify each review into Positive, Negative, or Neutral.
+
+Follow these examples:
+Example 1:
+Review: Excellent service. I am very happy.
+Category: Positive
+
+Example 2:
+Review: The item stopped working after one day.
+Category: Negative
+
+Example 3:
+Review: The parcel arrived this morning.
+Category: Neutral
+
+Example 4:
+Review: The product is useful, but delivery was late.
+Category: Neutral
+
+Now classify these reviews:
+1. The delivery was fast and the product works perfectly.
+2. The package arrived broken and customer support ignored me.
+3. It arrived yesterday. I have not tried it yet.
+4. Good quality, but the price is too high.
+5. I love the design. I would definitely buy it again.
+
+Return only the review number and category.

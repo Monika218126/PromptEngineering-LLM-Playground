@@ -1,0 +1,7 @@
+1. Positive
+2. Negative
+3. Neutral
+4. Neutral
+5. Positive
+
+Source status: Result supplied in the project brief. Replace/confirm with your own saved AI Studio run if required.

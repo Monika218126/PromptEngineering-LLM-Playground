@@ -1,0 +1,10 @@
+// Before PENDING :
+
+// Paste the exact JSON returned by Gemini here after running this test.
+
+{
+  "name": "Meera",
+  "date": "2026-11-05",
+  "amount": 1200,
+  "currency": "INR"
+}

@@ -1,0 +1,20 @@
+# Experiment 2 — Analysis Template
+
+## Aim
+Compare a direct prompt with a prompt requesting key calculation steps.
+
+## Expected mathematical result
+The correct change is ₹15. See `Expected_Output.txt` for the calculation.
+
+## Record actual results
+| Evaluation criterion | Direct prompt | Step-by-step prompt |
+|---|---|---|
+| Final answer correct? | Pending | Pending |
+| Key calculations shown? | Not requested | Check actual response |
+| Easy to verify? | Assess actual response | Assess actual response |
+
+## Analysis
+Complete this section after running both prompts. Compare the actual responses, not only the expected answer. Note any arithmetic errors, missing steps, or differences in final answer.
+
+## Conclusion
+Write a conclusion based on the two actual model responses. Step-by-step prompting may make intermediate calculations easier to inspect, but it does not guarantee correctness.

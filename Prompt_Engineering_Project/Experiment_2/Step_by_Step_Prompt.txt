@@ -1,0 +1,4 @@
+Solve the following problem carefully. Show the key calculation steps and then give the final answer.
+
+A student purchases 3 notebooks costing ₹40 each and 2 pens costing ₹15 each. 
+The shop provides a 10% discount on the total bill. The student pays ₹150. Calculate the change received.

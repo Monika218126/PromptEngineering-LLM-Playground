@@ -1,0 +1,9 @@
+PENDING — Paste the exact JSON returned by Gemini here after running this test.
+
+
+{
+  "name": "Karthik",
+  "date": "2026-12-20",
+  "amount": null,
+  "currency": null
+}

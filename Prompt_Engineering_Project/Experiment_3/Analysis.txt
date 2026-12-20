@@ -1,0 +1,20 @@
+# Experiment 3 — Analysis Template
+
+## Aim
+Extract transaction details from unstructured text into a consistent JSON object.
+
+## Required schema
+- `name`: string or null
+- `date`: YYYY-MM-DD string or null
+- `amount`: number or null
+- `currency`: string or null
+
+## Analysis
+Run each input separately using `JSON_Prompt_Template.txt`. Save the exact raw model output in the corresponding `*_Actual_Output.json` file. Compare it with the matching expected output and fill `Evaluation_Table.md`.
+
+Check both:
+1. Syntax validity — can the output be parsed as JSON?
+2. Semantic correctness — are the extracted values correct, including null values for missing information?
+
+## Conclusion
+Write the conclusion after calculating the actual success rate. A fixed schema and explicit missing-value rules can improve consistency, but the model's output must still be validated.

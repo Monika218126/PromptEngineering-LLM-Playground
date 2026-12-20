@@ -1,0 +1,17 @@
+You are a customer review sentiment classifier.
+
+Classify each review into exactly one category: Positive, Negative, or Neutral.
+
+Rules:
+1. Positive means the customer is satisfied.
+2. Negative means the customer is dissatisfied.
+3. Neutral means the review has no clear positive or negative sentiment.
+4. Return only the review number and its category.
+5. Do not explain your answers.
+
+Reviews:
+1. The delivery was fast and the product works perfectly.
+2. The package arrived broken and customer support ignored me.
+3. It arrived yesterday. I have not tried it yet.
+4. Good quality, but the price is too high.
+5. I love the design. I would definitely buy it again.

@@ -1,0 +1,17 @@
+REFERENCE ANSWER — NOT A VERIFIED GEMINI RESPONSE
+
+Total before discount:
+3 × ₹40 = ₹120
+2 × ₹15 = ₹30
+Total = ₹150
+
+Discount:
+10% of ₹150 = ₹15
+
+Discounted bill:
+₹150 − ₹15 = ₹135
+
+Change:
+₹150 − ₹135 = ₹15
+
+Final answer: ₹15
